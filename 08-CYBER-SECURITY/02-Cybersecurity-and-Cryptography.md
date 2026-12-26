@@ -1,31 +1,41 @@
-# Cybersecurity and Cryptography
+# 🔐 Cybersecurity & Cryptography
 
-## Cryptography
+### 📐 Layout / Formula
 
-**Cryptography** is the science of securing communication by converting information into an unreadable format (encryption) and converting it back (decryption) using keys.
+🔒 **Cryptography:** Plaintext → Encryption 🔑 → Ciphertext → Decryption 🔑 → Plaintext
 
-**It ensures:**
-- **Confidentiality** – Protects information from unauthorized access.
-- **Integrity** – Ensures data remains accurate.
-- **Authentication** – Verifies the identity of the sender.
-- **Non-repudiation** – Prevents denial of an action or communication.
+🛡️ **Security Goals (CIA + 2)**
+- 🔐 Confidentiality – Prevent unauthorized access.
+- ✅ Integrity – Maintain data accuracy.
+- 🪪 Authentication – Verify identity.
+- 🚫 Non-repudiation – Prevent denial of actions.
 
-## Types of Cryptography
+### 📊 Summary Table
 
-| Type | Description | Examples / Key Points |
+| 🔑 Type | ⚙️ Key Concept | 💡 Examples |
 |---|---|---|
-| Symmetric Key | Same key for encryption and decryption. | Fast; key distribution is difficult. DES, AES, Blowfish |
-| Asymmetric Key | Uses Public Key and Private Key. | Secure key exchange; slower. RSA, ECC |
-| Hash Functions | One-way; no decryption possible. | Password storage, digital signatures. MD5, SHA-1, SHA-256 |
-| Hybrid Cryptography | Combines symmetric and asymmetric methods. | SSL/TLS (HTTPS) |
-| Quantum Cryptography | Uses principles of quantum mechanics. | Quantum Key Distribution (QKD) |
+| 🔒 Symmetric | Same key 🔑 | AES, DES, Blowfish |
+| 🔐 Asymmetric | Public + Private keys | RSA, ECC |
+| #️⃣ Hashing | One-way; no decryption | MD5, SHA-1, SHA-256 |
+| 🔄 Hybrid | Combines both methods | SSL/TLS (HTTPS) |
+| ⚛️ Quantum | Quantum mechanics | QKD |
 
-## Applications of Cryptography
+### 🌐 Applications
 
-- **Data Security:** Protects sensitive data.
-- **Digital Signatures:** Ensures authenticity of sender.
-- **Online Banking & E-Commerce:** Secures transactions.
-- **Email Encryption:** Protects communication.
-- **Blockchain & Cryptocurrencies:** Uses cryptographic hashing.
+| Application | Purpose |
+|---|---|
+| 🗄️ Data Security | Protect sensitive data |
+| ✍️ Digital Signatures | Verify authenticity |
+| 🏦 Online Banking | Secure transactions |
+| 📧 Email Encryption | Private communication |
+| ⛓️ Blockchain | Cryptographic hashing |
 
-**Source:** `Computer_Notes(MM).pdf`
+> [!TIP]
+> 🧠 **Memory Hack:**
+> - 🔒 Symmetric = Same key
+> - 🔑 Asymmetric = Two keys
+> - #️⃣ Hashing = One-way
+> - 🔄 Hybrid = Combination
+> - ⚛️ Quantum = Physics
+>
+> 🛡️ **CIA = Confidentiality + Integrity + Authentication** (plus Non-repudiation!)
