@@ -1,56 +1,81 @@
-# COMPUTER BASICS
+# 💻 COMPUTER BASICS
+> 🎯 SSC CGL Tier 2 | Quick Revision Notes
 
-## 1. Definition
+### ⚙️ 1. Definition & Fundamentals
 
-A computer is an electronic device that accepts data, processes it, stores it and produces information.
+| 🖥️ Term | 📖 Meaning |
+|:---|:---|
+| 💻 Computer | Electronic device that accepts, processes, stores & produces information |
+| 📥 Data | Raw facts & figures |
+| 📊 Information | Processed, meaningful data |
+| 🧠 CPU | Brain of the computer |
+| 🔢 Binary System | Number system using 0 and 1 |
 
-- Data: Raw facts and figures.
-- Information: Processed and meaningful data.
+### 🚀 2. Characteristics of Computer
 
-## 2. Characteristics
+| ⚡ Feature | 💡 Key Meaning |
+|:---|:---|
+| 🚄 Speed | Executes millions of operations rapidly |
+| 🎯 Accuracy | Produces correct results with correct input |
+| 🤖 Automation | Works automatically using instructions |
+| 💾 Storage | Stores huge amounts of data |
+| 🔄 Versatility | Performs multiple types of tasks |
+| 🔋 Diligence | Works continuously without fatigue |
 
-| Feature | Meaning |
-|---|---|
-| Speed | Performs millions of operations quickly. |
-| Accuracy | Gives accurate results with correct input. |
-| Automation | Works automatically after instructions are given. |
-| Storage | Stores large amounts of data. |
-| Versatility | Performs different types of tasks. |
-| Diligence | Works continuously without fatigue. |
+### 🔄 3. Basic Operations (IPOS Cycle)
 
-## 3. Basic Operations
+| 🔢 Stage | ⚙️ Operation | 🎯 Function |
+|:---:|:---|:---|
+| 1️⃣ | 📥 Input | Accepts data & instructions |
+| 2️⃣ | ⚙️ Processing | Converts data into information |
+| 3️⃣ | 📤 Output | Displays processed results |
+| 4️⃣ | 💾 Storage | Saves data for future use |
 
-**Input → Processing → Output → Storage**
+📌 **Flow:** Input → Processing → Output → Storage
 
-| Operation | Function |
-|---|---|
-| Input | Accepts data and instructions. |
-| Processing | Processes data through CPU. |
-| Output | Produces results. |
-| Storage | Saves data for future use. |
+### 🚀 4. CPU Speed Measurement
 
-## 4. CPU Speed Units
+| 📏 Unit | 🔢 Equivalent |
+|:---|:---:|
+| 1️⃣ Hertz (Hz) | 1 cycle/second |
+| 1️⃣ Kilohertz (kHz) | $10^3$ Hz |
+| 1️⃣ Megahertz (MHz) | $10^6$ Hz |
+| 1️⃣ Gigahertz (GHz) | $10^9$ Hz |
 
-| Unit | Equivalent |
-|---|---:|
-| 1 Hz | 1 cycle/second |
-| 1 kHz | 1,000 Hz |
-| 1 MHz | 10⁶ Hz |
-| 1 GHz | 10⁹ Hz |
+### 🔢 5. Binary System & Data Units
 
-## 5. Binary System
+| 💾 Term | 📖 Definition |
+|:---|:---|
+| 0️⃣ Binary | Base-2 number system |
+| 🔹 Bit | Smallest unit of data |
+| 🔸 Nibble | 4 bits |
+| 📦 Byte | 8 bits |
+| 🔢 Binary Digits | 0 and 1 |
 
-- Computers use the binary system (0 and 1).
-- Bit: Binary Digit; smallest unit of data.
-- 1 Byte = 8 Bits.
+### 🏆 6. Important Exam Facts
 
-## 6. Important Facts
+| 🎯 Topic | 🧠 Important Fact |
+|:---|:---|
+| 🧠 CPU | Brain of computer |
+| 🖥️ ENIAC | First general-purpose electronic computer |
+| 📅 ENIAC | Developed in 1946 |
+| 🌍 Computer Literacy Day | 2 December |
+| 🔢 Binary System | Uses 0 and 1 |
+| 💾 Smallest Data Unit | Bit |
+| 📦 Byte | 8 Bits |
 
-| Term | Fact |
-|---|---|
-| CPU | Brain of computer |
-| ENIAC | First general-purpose electronic computer (1946) |
-| Computer Literacy Day | 2 December |
+### 🧠 QUICK MEMORY HACK
 
----
-**Source:** Computer_Notes(MM).pdf
+> [!TIP]
+> 🚀 **Remember:**
+>
+> - 💻 Computer = Input + Processing + Output + Storage
+> - 🧠 CPU = Brain
+> - 🔢 Binary = 0 & 1
+> - 🔹 Bit = Smallest unit
+> - 📦 Byte = 8 Bits
+> - 🚄 Hz = Cycles per second
+> - 🏆 ENIAC = 1946
+> - 📅 Literacy Day = 2 December
+>
+> ⚡ **IPOS = Input → Processing → Output → Storage**
